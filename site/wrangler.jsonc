@@ -1,0 +1,10 @@
+// Hosting: static files on Cloudflare, no code runs on the server
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "pkgsnitch",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "pkgsnitch.benedikt-pkr.info", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}
