@@ -9,7 +9,7 @@ use std::io::{Seek, SeekFrom, Write};
 use std::path::{Path, PathBuf};
 use std::process::{Command, Output, Stdio};
 use std::sync::atomic::{AtomicU32, Ordering};
-use std::time::{SystemTime, UNIX_EPOCH};
+use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 use anyhow::{bail, Context, Result};
 use serde::Serialize;
@@ -33,6 +33,10 @@ const ASSETS: &[(&str, &str)] = &[
 const TARBALL: &str = "/tmp/pkgsnitch-target.tgz";
 /// Where copied-in Python archives go: next to what pip downloads.
 const WHEELS: &str = "/work/wheels";
+
+/// How long to wait before building the image again, in seconds. Docker Hub
+/// limits downloads per address, and CI runners share theirs with strangers.
+const BUILD_PAUSES: [u64; 3] = [10, 30, 60];
 
 /// Makes container names unique when several start in the same instant.
 static STARTED: AtomicU32 = AtomicU32::new(0);
@@ -167,9 +171,20 @@ impl Sandbox {
             .path()
             .to_str()
             .context("temp path is not valid UTF-8")?;
-        self.run(&["build", "--quiet", "--tag", &self.image, dir])
-            .context("building the sandbox image failed")?;
-        Ok(())
+        let mut pauses = BUILD_PAUSES.iter();
+        loop {
+            let error = match self.run(&["build", "--quiet", "--tag", &self.image, dir]) {
+                Ok(_) => return Ok(()),
+                Err(error) => error,
+            };
+            match pauses.next() {
+                Some(&seconds) if may_pass(&error.to_string()) => {
+                    eprintln!("  the download was refused, trying again in {seconds} seconds...");
+                    std::thread::sleep(Duration::from_secs(seconds));
+                }
+                _ => return Err(error.context("building the sandbox image failed")),
+            }
+        }
     }
 
     /// Install and exercise one target.
@@ -380,6 +395,25 @@ impl Sandbox {
     }
 }
 
+/// Whether a failed image build is worth another try: the registry or the
+/// network was busy, as opposed to a mistake that stays.
+fn may_pass(message: &str) -> bool {
+    let message = message.to_ascii_lowercase();
+    [
+        "429 too many requests",
+        "toomanyrequests",
+        "502 bad gateway",
+        "503 service unavailable",
+        "504 gateway time",
+        "i/o timeout",
+        "tls handshake timeout",
+        "connection reset by peer",
+        "temporary failure in name resolution",
+    ]
+    .iter()
+    .any(|sign| message.contains(sign))
+}
+
 /// The file name of a local archive, which ends up in a path inside the
 /// sandbox and must therefore be plain.
 fn archive_name(path: &Path) -> Result<&str> {
@@ -486,6 +520,17 @@ mod tests {
                 "{name} is embedded but the Dockerfile does not COPY it"
             );
         }
+    }
+
+    #[test]
+    fn only_a_busy_registry_is_worth_another_try() {
+        assert!(may_pass(
+            "failed to resolve source metadata for docker.io/library/node: \
+             unexpected status from HEAD request: 429 Too Many Requests"
+        ));
+        assert!(may_pass("net/http: TLS handshake timeout"));
+        assert!(!may_pass("failed to solve: node:99: not found"));
+        assert!(!may_pass("no space left on device"));
     }
 
     #[test]
