@@ -1,0 +1,4 @@
+Contact: mailto:contact@benedikt-pkr.info
+Expires: 2027-12-28T00:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://pkgsnitch.benedikt-pkr.info/.well-known/security.txt

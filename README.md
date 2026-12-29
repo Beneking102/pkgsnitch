@@ -5,7 +5,7 @@ _by [Bene Pankratz (@Beneking102)](https://github.com/Beneking102) · [benedikt-
 [![CI](https://github.com/Beneking102/pkgsnitch/actions/workflows/ci.yml/badge.svg)](https://github.com/Beneking102/pkgsnitch/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/Beneking102/pkgsnitch)](https://github.com/Beneking102/pkgsnitch/releases/latest)
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-pkgsnitch-blue?logo=github)](https://github.com/marketplace/actions/pkgsnitch)
-[![Weekly watch](https://img.shields.io/badge/weekly%20watch-100%20packages-2f7d4f)](https://beneking102.github.io/pkgsnitch/)
+[![Weekly watch](https://img.shields.io/badge/weekly%20watch-100%20packages-2f7d4f)](https://pkgsnitch.benedikt-pkr.info/#week)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 **See what a dependency update actually does before you take it.** pkgsnitch runs the old and the new version of a package in a sandbox, watches both, and reports what the new one does that the old one did not. It also tells you which of your pinned versions are behind, in ten ecosystems.
@@ -106,7 +106,7 @@ puppeteer     DNS lookup: storage.googleapis.com
 | medium | starts a process; a changed install script; a new dependency with an install script |
 | low | a new dependency |
 
-A weekly job runs pkgsnitch over the latest release of 100 widely used npm and PyPI packages; the result is at [beneking102.github.io/pkgsnitch](https://beneking102.github.io/pkgsnitch/).
+A weekly job runs pkgsnitch over the latest release of 100 widely used npm and PyPI packages; the result is at [pkgsnitch.benedikt-pkr.info](https://pkgsnitch.benedikt-pkr.info/#week). The page and its data are built by [site/](site/).
 
 A rating says how alarming it is for a package to *start* doing something. A tool that has always downloaded a binary on install produces no finding on update. On 30 real updates of widely used packages (lodash, express, typescript, next, vite, prisma and others) pkgsnitch reported nothing above `info`.
 

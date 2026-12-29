@@ -1,0 +1,949 @@
+{
+ "date": "2026-12-28",
+ "packages": [
+  {
+   "name": "bcrypt",
+   "registry": "npm",
+   "from": "5.1.1",
+   "to": "6.0.0",
+   "state": "new",
+   "calls": 1491,
+   "findings": [
+    {
+     "severity": "medium",
+     "phase": "manifest",
+     "title": "install script changed",
+     "target": "install: node-gyp-build",
+     "why": "the command run on install is different",
+     "evidence": "read from the manifest and lockfile the fetch left behind"
+    },
+    {
+     "severity": "medium",
+     "phase": "install",
+     "title": "runs command",
+     "target": "node-gyp-build",
+     "why": "starts a new process",
+     "actor": "sh -c node-gyp-build (in bcrypt)",
+     "evidence": "execve(\"/work/node_modules/.bin/node-gyp-build\", [\"node-gyp-build\"], 0x55b5b58f1e28 /* 51 vars */) = 0"
+    },
+    {
+     "severity": "medium",
+     "phase": "install",
+     "title": "runs command",
+     "target": "node-gyp-build-test",
+     "why": "starts a new process",
+     "actor": "sh -c node-gyp-build-test (in bcrypt)",
+     "evidence": "execve(\"/work/node_modules/.bin/node-gyp-build-test\", [\"node-gyp-build-test\"], 0x55804010ae38 /* 51 vars */) = 0"
+    },
+    {
+     "severity": "low",
+     "phase": "manifest",
+     "title": "new dependency",
+     "target": "node-gyp-build@4.8.4",
+     "why": "more code from another author enters your tree",
+     "evidence": "read from the manifest and lockfile the fetch left behind"
+    }
+   ]
+  },
+  {
+   "name": "typescript",
+   "registry": "npm",
+   "from": "7.0.2",
+   "to": "7.1.2",
+   "state": "minor",
+   "calls": 1383,
+   "findings": [
+    {
+     "severity": "low",
+     "phase": "manifest",
+     "title": "new dependency",
+     "target": "@typescript/typescript-android-arm64@7.1.2",
+     "why": "more code from another author enters your tree",
+     "evidence": "read from the manifest and lockfile the fetch left behind"
+    }
+   ]
+  },
+  {
+   "name": "@babel/core",
+   "registry": "npm",
+   "from": "8.1.8",
+   "to": "8.1.9",
+   "state": "quiet",
+   "calls": 1698,
+   "findings": []
+  },
+  {
+   "name": "@types/node",
+   "registry": "npm",
+   "from": "26.6.11",
+   "to": "26.6.12",
+   "state": "quiet",
+   "calls": 1381,
+   "findings": []
+  },
+  {
+   "name": "aiohttp",
+   "registry": "PyPI",
+   "from": "3.14.4",
+   "to": "3.14.5",
+   "state": "quiet",
+   "calls": 1709,
+   "findings": []
+  },
+  {
+   "name": "async",
+   "registry": "npm",
+   "from": "3.2.5",
+   "to": "3.2.6",
+   "state": "quiet",
+   "calls": 1384,
+   "findings": []
+  },
+  {
+   "name": "attrs",
+   "registry": "PyPI",
+   "from": "25.4.0",
+   "to": "26.1.0",
+   "state": "quiet",
+   "calls": 857,
+   "findings": []
+  },
+  {
+   "name": "axios",
+   "registry": "npm",
+   "from": "1.22.0",
+   "to": "1.23.0",
+   "state": "quiet",
+   "calls": 1922,
+   "findings": []
+  },
+  {
+   "name": "beautifulsoup4",
+   "registry": "PyPI",
+   "from": "4.14.3",
+   "to": "4.15.0",
+   "state": "quiet",
+   "calls": 931,
+   "findings": []
+  },
+  {
+   "name": "boto3",
+   "registry": "PyPI",
+   "from": "1.45.7",
+   "to": "1.45.8",
+   "state": "quiet",
+   "calls": 5978,
+   "findings": []
+  },
+  {
+   "name": "botocore",
+   "registry": "PyPI",
+   "from": "1.45.7",
+   "to": "1.45.8",
+   "state": "quiet",
+   "calls": 5264,
+   "findings": []
+  },
+  {
+   "name": "certifi",
+   "registry": "PyPI",
+   "from": "2026.10.23",
+   "to": "2026.11.20",
+   "state": "quiet",
+   "calls": 783,
+   "findings": []
+  },
+  {
+   "name": "cffi",
+   "registry": "PyPI",
+   "from": "2.1.0",
+   "to": "2.1.1",
+   "state": "quiet",
+   "calls": 881,
+   "findings": []
+  },
+  {
+   "name": "chalk",
+   "registry": "npm",
+   "from": "6.0.0",
+   "to": "6.0.1",
+   "state": "quiet",
+   "calls": 1396,
+   "findings": []
+  },
+  {
+   "name": "charset-normalizer",
+   "registry": "PyPI",
+   "from": "3.5.2",
+   "to": "3.5.3",
+   "state": "quiet",
+   "calls": 808,
+   "findings": []
+  },
+  {
+   "name": "classnames",
+   "registry": "npm",
+   "from": "2.5.0",
+   "to": "2.5.1",
+   "state": "quiet",
+   "calls": 1380,
+   "findings": []
+  },
+  {
+   "name": "click",
+   "registry": "PyPI",
+   "from": "8.5.0",
+   "to": "8.5.1",
+   "state": "quiet",
+   "calls": 832,
+   "findings": []
+  },
+  {
+   "name": "colorama",
+   "registry": "PyPI",
+   "from": "0.4.5",
+   "to": "0.4.6",
+   "state": "quiet",
+   "calls": 793,
+   "findings": []
+  },
+  {
+   "name": "commander",
+   "registry": "npm",
+   "from": "15.0.0",
+   "to": "15.1.0",
+   "state": "quiet",
+   "calls": 1399,
+   "findings": []
+  },
+  {
+   "name": "core-js",
+   "registry": "npm",
+   "from": "3.51.0",
+   "to": "3.52.0",
+   "state": "quiet",
+   "calls": 2348,
+   "findings": []
+  },
+  {
+   "name": "cryptography",
+   "registry": "PyPI",
+   "from": "51.0.0",
+   "to": "51.0.1",
+   "state": "quiet",
+   "calls": 1340,
+   "findings": []
+  },
+  {
+   "name": "date-fns",
+   "registry": "npm",
+   "from": "4.3.0",
+   "to": "4.4.0",
+   "state": "quiet",
+   "calls": 2049,
+   "findings": []
+  },
+  {
+   "name": "dayjs",
+   "registry": "npm",
+   "from": "1.11.22",
+   "to": "1.11.23",
+   "state": "quiet",
+   "calls": 1381,
+   "findings": []
+  },
+  {
+   "name": "debug",
+   "registry": "npm",
+   "from": "4.4.1",
+   "to": "4.4.3",
+   "state": "quiet",
+   "calls": 1390,
+   "findings": []
+  },
+  {
+   "name": "django",
+   "registry": "PyPI",
+   "from": "6.1.3",
+   "to": "6.1.4",
+   "state": "quiet",
+   "calls": 10726,
+   "findings": []
+  },
+  {
+   "name": "dotenv",
+   "registry": "npm",
+   "from": "18.0.9",
+   "to": "18.0.10",
+   "state": "quiet",
+   "calls": 1381,
+   "findings": []
+  },
+  {
+   "name": "esbuild",
+   "registry": "npm",
+   "from": "0.28.1",
+   "to": "0.28.2",
+   "state": "quiet",
+   "calls": 1446,
+   "findings": []
+  },
+  {
+   "name": "eslint",
+   "registry": "npm",
+   "from": "10.16.0",
+   "to": "10.17.0",
+   "state": "quiet",
+   "calls": 1669,
+   "findings": []
+  },
+  {
+   "name": "express",
+   "registry": "npm",
+   "from": "5.2.1",
+   "to": "5.3.0",
+   "state": "quiet",
+   "calls": 1628,
+   "findings": []
+  },
+  {
+   "name": "fastapi",
+   "registry": "PyPI",
+   "from": "0.169.0",
+   "to": "0.169.1",
+   "state": "quiet",
+   "calls": 2827,
+   "findings": []
+  },
+  {
+   "name": "flask",
+   "registry": "PyPI",
+   "from": "3.1.2",
+   "to": "3.1.3",
+   "state": "quiet",
+   "calls": 1762,
+   "findings": []
+  },
+  {
+   "name": "glob",
+   "registry": "npm",
+   "from": "15.0.16",
+   "to": "15.0.17",
+   "state": "quiet",
+   "calls": 1387,
+   "findings": []
+  },
+  {
+   "name": "greenlet",
+   "registry": "PyPI",
+   "from": "3.5.5",
+   "to": "3.5.6",
+   "state": "quiet",
+   "calls": 924,
+   "findings": []
+  },
+  {
+   "name": "httpx",
+   "registry": "PyPI",
+   "from": "0.28.1",
+   "to": "0.29.0",
+   "state": "quiet",
+   "calls": 1617,
+   "findings": []
+  },
+  {
+   "name": "idna",
+   "registry": "PyPI",
+   "from": "3.21",
+   "to": "3.22",
+   "state": "quiet",
+   "calls": 777,
+   "findings": []
+  },
+  {
+   "name": "inquirer",
+   "registry": "npm",
+   "from": "16.0.2",
+   "to": "16.0.3",
+   "state": "quiet",
+   "calls": 1685,
+   "findings": []
+  },
+  {
+   "name": "jest",
+   "registry": "npm",
+   "from": "30.5.1",
+   "to": "30.5.2",
+   "state": "quiet",
+   "calls": 1767,
+   "findings": []
+  },
+  {
+   "name": "jinja2",
+   "registry": "PyPI",
+   "from": "3.1.5",
+   "to": "3.1.6",
+   "state": "quiet",
+   "calls": 951,
+   "findings": []
+  },
+  {
+   "name": "jmespath",
+   "registry": "PyPI",
+   "from": "1.0.1",
+   "to": "1.1.0",
+   "state": "quiet",
+   "calls": 789,
+   "findings": []
+  },
+  {
+   "name": "jsonwebtoken",
+   "registry": "npm",
+   "from": "9.0.2",
+   "to": "9.0.3",
+   "state": "quiet",
+   "calls": 1483,
+   "findings": []
+  },
+  {
+   "name": "lodash",
+   "registry": "npm",
+   "from": "4.18.0",
+   "to": "4.18.1",
+   "state": "quiet",
+   "calls": 1380,
+   "findings": []
+  },
+  {
+   "name": "lxml",
+   "registry": "PyPI",
+   "from": "6.2.0",
+   "to": "6.2.1",
+   "state": "quiet",
+   "calls": 1003,
+   "findings": []
+  },
+  {
+   "name": "markupsafe",
+   "registry": "PyPI",
+   "from": "3.0.3",
+   "to": "3.0.4",
+   "state": "quiet",
+   "calls": 736,
+   "findings": []
+  },
+  {
+   "name": "minimist",
+   "registry": "npm",
+   "from": "1.2.7",
+   "to": "1.2.8",
+   "state": "quiet",
+   "calls": 1381,
+   "findings": []
+  },
+  {
+   "name": "mocha",
+   "registry": "npm",
+   "from": "12.0.2",
+   "to": "12.0.3",
+   "state": "quiet",
+   "calls": 1624,
+   "findings": []
+  },
+  {
+   "name": "moment",
+   "registry": "npm",
+   "from": "2.30.1",
+   "to": "2.31.0",
+   "state": "quiet",
+   "calls": 1381,
+   "findings": []
+  },
+  {
+   "name": "mongoose",
+   "registry": "npm",
+   "from": "9.13.6",
+   "to": "9.13.7",
+   "state": "quiet",
+   "calls": 1892,
+   "findings": []
+  },
+  {
+   "name": "mysql2",
+   "registry": "npm",
+   "from": "3.26.7",
+   "to": "3.27.0",
+   "state": "quiet",
+   "calls": 1505,
+   "findings": []
+  },
+  {
+   "name": "nanoid",
+   "registry": "npm",
+   "from": "6.0.1",
+   "to": "6.0.2",
+   "state": "quiet",
+   "calls": 1382,
+   "findings": []
+  },
+  {
+   "name": "next",
+   "registry": "npm",
+   "from": "16.5.2",
+   "to": "16.5.3",
+   "state": "quiet",
+   "calls": 1499,
+   "findings": []
+  },
+  {
+   "name": "node-fetch",
+   "registry": "npm",
+   "from": "3.3.1",
+   "to": "3.3.2",
+   "state": "quiet",
+   "calls": 1452,
+   "findings": []
+  },
+  {
+   "name": "nodemon",
+   "registry": "npm",
+   "from": "3.1.13",
+   "to": "3.1.14",
+   "state": "quiet",
+   "calls": 1574,
+   "findings": []
+  },
+  {
+   "name": "numpy",
+   "registry": "PyPI",
+   "from": "2.5.4",
+   "to": "2.5.5",
+   "state": "quiet",
+   "calls": 3536,
+   "findings": []
+  },
+  {
+   "name": "packaging",
+   "registry": "PyPI",
+   "from": "26.3",
+   "to": "26.4",
+   "state": "quiet",
+   "calls": 814,
+   "findings": []
+  },
+  {
+   "name": "pandas",
+   "registry": "PyPI",
+   "from": "3.1.1",
+   "to": "3.1.2",
+   "state": "quiet",
+   "calls": 12420,
+   "findings": []
+  },
+  {
+   "name": "pg",
+   "registry": "npm",
+   "from": "8.23.0",
+   "to": "8.23.1",
+   "state": "quiet",
+   "calls": 1441,
+   "findings": []
+  },
+  {
+   "name": "pillow",
+   "registry": "PyPI",
+   "from": "12.3.0",
+   "to": "13.0.0",
+   "state": "quiet",
+   "calls": 1253,
+   "findings": []
+  },
+  {
+   "name": "pluggy",
+   "registry": "PyPI",
+   "from": "1.6.0",
+   "to": "1.7.0",
+   "state": "quiet",
+   "calls": 807,
+   "findings": []
+  },
+  {
+   "name": "prettier",
+   "registry": "npm",
+   "from": "3.10.2",
+   "to": "3.10.3",
+   "state": "quiet",
+   "calls": 1387,
+   "findings": []
+  },
+  {
+   "name": "protobuf",
+   "registry": "PyPI",
+   "from": "7.37.0",
+   "to": "7.37.1",
+   "state": "quiet",
+   "calls": 1064,
+   "findings": []
+  },
+  {
+   "name": "psycopg2-binary",
+   "registry": "PyPI",
+   "from": "2.9.12",
+   "to": "2.9.13",
+   "state": "quiet",
+   "calls": 859,
+   "findings": []
+  },
+  {
+   "name": "puppeteer",
+   "registry": "npm",
+   "from": "26.2.0",
+   "to": "26.3.0",
+   "state": "quiet",
+   "calls": 3538,
+   "findings": []
+  },
+  {
+   "name": "pycparser",
+   "registry": "PyPI",
+   "from": "3.11",
+   "to": "3.12",
+   "state": "quiet",
+   "calls": 775,
+   "findings": []
+  },
+  {
+   "name": "pydantic",
+   "registry": "PyPI",
+   "from": "2.14.3",
+   "to": "2.14.4",
+   "state": "quiet",
+   "calls": 1426,
+   "findings": []
+  },
+  {
+   "name": "pyjwt",
+   "registry": "PyPI",
+   "from": "2.15.0",
+   "to": "2.15.1",
+   "state": "quiet",
+   "calls": 860,
+   "findings": []
+  },
+  {
+   "name": "pytest",
+   "registry": "PyPI",
+   "from": "9.1.1",
+   "to": "9.2.0",
+   "state": "quiet",
+   "calls": 3360,
+   "findings": []
+  },
+  {
+   "name": "python-dateutil",
+   "registry": "PyPI",
+   "from": "3.0.0",
+   "to": "4.0.0",
+   "state": "quiet",
+   "calls": 1572,
+   "findings": []
+  },
+  {
+   "name": "pytz",
+   "registry": "PyPI",
+   "from": "2026.5",
+   "to": "2026.6",
+   "state": "quiet",
+   "calls": 1371,
+   "findings": []
+  },
+  {
+   "name": "pyyaml",
+   "registry": "PyPI",
+   "from": "6.0.4",
+   "to": "6.0.5",
+   "state": "quiet",
+   "calls": 832,
+   "findings": []
+  },
+  {
+   "name": "react",
+   "registry": "npm",
+   "from": "19.3.0",
+   "to": "19.3.1",
+   "state": "quiet",
+   "calls": 1382,
+   "findings": []
+  },
+  {
+   "name": "react-dom",
+   "registry": "npm",
+   "from": "19.3.0",
+   "to": "19.3.1",
+   "state": "quiet",
+   "calls": 1387,
+   "findings": []
+  },
+  {
+   "name": "redis",
+   "registry": "npm",
+   "from": "6.3.1",
+   "to": "6.4.0",
+   "state": "quiet",
+   "calls": 2116,
+   "findings": []
+  },
+  {
+   "name": "requests",
+   "registry": "PyPI",
+   "from": "2.34.1",
+   "to": "2.34.2",
+   "state": "quiet",
+   "calls": 1431,
+   "findings": []
+  },
+  {
+   "name": "rich",
+   "registry": "PyPI",
+   "from": "14.3.4",
+   "to": "15.0.0",
+   "state": "quiet",
+   "calls": 3368,
+   "findings": []
+  },
+  {
+   "name": "rollup",
+   "registry": "npm",
+   "from": "5.2.0",
+   "to": "5.2.1",
+   "state": "quiet",
+   "calls": 1416,
+   "findings": []
+  },
+  {
+   "name": "rxjs",
+   "registry": "npm",
+   "from": "7.8.1",
+   "to": "7.8.2",
+   "state": "quiet",
+   "calls": 1608,
+   "findings": []
+  },
+  {
+   "name": "scikit-learn",
+   "registry": "PyPI",
+   "from": "1.9.1",
+   "to": "1.10.0",
+   "state": "quiet",
+   "calls": 15126,
+   "findings": []
+  },
+  {
+   "name": "scipy",
+   "registry": "PyPI",
+   "from": "1.18.0",
+   "to": "1.18.1",
+   "state": "quiet",
+   "calls": 9224,
+   "findings": []
+  },
+  {
+   "name": "semver",
+   "registry": "npm",
+   "from": "7.8.5",
+   "to": "7.8.6",
+   "state": "quiet",
+   "calls": 1427,
+   "findings": []
+  },
+  {
+   "name": "setuptools",
+   "registry": "PyPI",
+   "from": "84.2.0",
+   "to": "84.2.1",
+   "state": "quiet",
+   "calls": 2272,
+   "findings": []
+  },
+  {
+   "name": "sharp",
+   "registry": "npm",
+   "from": "0.35.5",
+   "to": "0.35.6",
+   "state": "quiet",
+   "calls": 1492,
+   "findings": []
+  },
+  {
+   "name": "six",
+   "registry": "PyPI",
+   "from": "1.16.0",
+   "to": "1.17.0",
+   "state": "quiet",
+   "calls": 714,
+   "findings": []
+  },
+  {
+   "name": "socket.io",
+   "registry": "npm",
+   "from": "4.8.3",
+   "to": "4.8.4",
+   "state": "quiet",
+   "calls": 1499,
+   "findings": []
+  },
+  {
+   "name": "sqlalchemy",
+   "registry": "PyPI",
+   "from": "2.1.9",
+   "to": "2.1.10",
+   "state": "quiet",
+   "calls": 2298,
+   "findings": []
+  },
+  {
+   "name": "starlette",
+   "registry": "PyPI",
+   "from": "1.11.1",
+   "to": "1.11.2",
+   "state": "quiet",
+   "calls": 1246,
+   "findings": []
+  },
+  {
+   "name": "tomli",
+   "registry": "PyPI",
+   "from": "2.4.1",
+   "to": "2.5.0",
+   "state": "quiet",
+   "calls": 751,
+   "findings": []
+  },
+  {
+   "name": "tqdm",
+   "registry": "PyPI",
+   "from": "4.70.1",
+   "to": "4.70.2",
+   "state": "quiet",
+   "calls": 982,
+   "findings": []
+  },
+  {
+   "name": "tslib",
+   "registry": "npm",
+   "from": "2.8.1",
+   "to": "2.9.1",
+   "state": "quiet",
+   "calls": 1383,
+   "findings": []
+  },
+  {
+   "name": "typing-extensions",
+   "registry": "PyPI",
+   "from": "4.15.0",
+   "to": "4.16.0",
+   "state": "quiet",
+   "calls": 731,
+   "findings": []
+  },
+  {
+   "name": "urllib3",
+   "registry": "PyPI",
+   "from": "2.8.0",
+   "to": "2.8.1",
+   "state": "quiet",
+   "calls": 1033,
+   "findings": []
+  },
+  {
+   "name": "uuid",
+   "registry": "npm",
+   "from": "14.0.2",
+   "to": "14.0.3",
+   "state": "quiet",
+   "calls": 1437,
+   "findings": []
+  },
+  {
+   "name": "uvicorn",
+   "registry": "PyPI",
+   "from": "0.57.0",
+   "to": "0.58.0",
+   "state": "quiet",
+   "calls": 1305,
+   "findings": []
+  },
+  {
+   "name": "vite",
+   "registry": "npm",
+   "from": "8.4.5",
+   "to": "8.4.6",
+   "state": "quiet",
+   "calls": 1510,
+   "findings": []
+  },
+  {
+   "name": "vue",
+   "registry": "npm",
+   "from": "3.5.47",
+   "to": "3.5.48",
+   "state": "quiet",
+   "calls": 1451,
+   "findings": []
+  },
+  {
+   "name": "webpack",
+   "registry": "npm",
+   "from": "5.114.3",
+   "to": "5.114.4",
+   "state": "quiet",
+   "calls": 1451,
+   "findings": []
+  },
+  {
+   "name": "werkzeug",
+   "registry": "PyPI",
+   "from": "3.1.8",
+   "to": "3.1.9",
+   "state": "quiet",
+   "calls": 1156,
+   "findings": []
+  },
+  {
+   "name": "wheel",
+   "registry": "PyPI",
+   "from": "0.47.0",
+   "to": "0.48.0",
+   "state": "quiet",
+   "calls": 916,
+   "findings": []
+  },
+  {
+   "name": "ws",
+   "registry": "npm",
+   "from": "8.23.3",
+   "to": "8.23.4",
+   "state": "quiet",
+   "calls": 1412,
+   "findings": []
+  },
+  {
+   "name": "yargs",
+   "registry": "npm",
+   "from": "18.2.0",
+   "to": "18.2.1",
+   "state": "quiet",
+   "calls": 1583,
+   "findings": []
+  },
+  {
+   "name": "zod",
+   "registry": "npm",
+   "from": "4.6.6",
+   "to": "4.6.7",
+   "state": "quiet",
+   "calls": 1477,
+   "findings": []
+  }
+ ]
+}
