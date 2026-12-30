@@ -80,7 +80,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp ../source/site/wrangler.jsonc .
+          cp ../source/wrangler.jsonc .
           git init --quiet --initial-branch site
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
