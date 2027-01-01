@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
+import axios from "../src/data/axios.json" with { type: "json" };
 import demo from "../src/data/demo.json" with { type: "json" };
 import week from "../src/data/week.json" with { type: "json" };
 import { longDate, packageUrl, STATES, summarize, type Week } from "../src/lib/watch.ts";
@@ -39,5 +41,29 @@ test("the data of the website is complete", () => {
     assert.ok(STATES[item.state], item.name);
     assert.ok(URL.canParse(packageUrl(item)), item.name);
   }
-  assert.equal(demo.findings.length, 14);
+  assert.equal(demo.findings.length, 15);
+});
+
+// The case study says: three findings and "medium" before, nine and "critical" after.
+test("the case study tells what the two runs really found", () => {
+  const severities = (run: Array<{ severity: string }>) => new Set(run.map(({ severity }) => severity));
+  assert.equal(axios.before.length, 3);
+  assert.deepEqual(severities(axios.before), new Set(["medium"]));
+  assert.equal(axios.after.length, 9);
+  assert.ok(severities(axios.after).has("critical"));
+});
+
+// It also shows a line of setup.js with its meaning, and says: nine of twelve
+// variants are attacks, 0.3.0 let five of them through, 0.4.0 none.
+test("the case study shows the real script and the real verdicts", () => {
+  const { script, variants } = axios;
+  assert.equal(Buffer.from([...script.hidden].reverse().join(""), "base64").toString(), script.plain);
+  assert.ok(readFileSync(new URL("../../demo/axios-2026/crypto-4.2.1/setup.js", import.meta.url), "utf8").includes(script.hidden));
+
+  const { build, later, watched, ...attacks } = variants;
+  const fails = (severity: string) => severity === "high" || severity === "critical";
+  assert.equal(Object.keys(attacks).length, 9);
+  assert.equal(Object.values(attacks).filter(({ before }) => !fails(before)).length, 5);
+  assert.ok(Object.values(attacks).every(({ after }) => fails(after)));
+  assert.ok([build, later, watched].every(({ before, after }) => before === after && !fails(after)));
 });

@@ -11,5 +11,11 @@
 /og.png
   ! Cross-Origin-Resource-Policy
 
+/og-axios.png
+  ! Cross-Origin-Resource-Policy
+
+/og-axios-de.png
+  ! Cross-Origin-Resource-Policy
+
 /assets/*
   Cache-Control: public, max-age=31536000, immutable

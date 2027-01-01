@@ -88,6 +88,18 @@ export function Home() {
       </section>
 
       <section className="pt-24 sm:pt-36">
+        <h2 className="max-w-3xl text-3xl font-semibold tracking-tight sm:text-5xl">Put to the test with the axios attack</h2>
+        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-soft">
+          In March 2026, two versions of axios carried a trojan. I rebuilt the attack in a harmless form. The first time, pkgsnitch would have let it
+          through. The case study shows why, what has changed since, and what it still cannot see.
+        </p>
+        <p className="mt-7 flex flex-wrap gap-3">
+          <a href="/cases/axios" className="action action-main">Read the case study</a>
+          <a href="/de/cases/axios" hrefLang="de" lang="de" className="action action-quiet">Auf Deutsch lesen</a>
+        </p>
+      </section>
+
+      <section className="pt-24 sm:pt-36">
         <h2 className="text-3xl font-semibold tracking-tight sm:text-5xl">Four commands for four questions</h2>
         <dl className="mt-10">
           {COMMANDS.map(({ command, text }) => (

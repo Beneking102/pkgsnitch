@@ -131,6 +131,12 @@
     .beam::before { inset: -4rem 0 -4rem -9rem; }
   }
 
+  /* Three hours in which the manipulated versions could be installed. */
+  .timeline-live {
+    background: linear-gradient(in oklab 180deg, var(--color-critical), var(--color-high));
+    box-shadow: 0 0 1.25rem 0.125rem rgb(255 119 99 / 0.45);
+  }
+
   .arrive { animation: arrive 480ms var(--ease-out-soft) backwards; }
 }
 
