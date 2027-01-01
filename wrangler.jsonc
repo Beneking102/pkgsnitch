@@ -1,0 +1,14 @@
+// Hosting of the website: static files on Cloudflare, no code runs on the server.
+// The weekly job puts the finished website on the branch site, the build only collects it from there.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "pkgsnitch",
+  "compatibility_date": "2026-12-01",
+  "build": {
+    "command": "git fetch --depth 1 https://github.com/Beneking102/pkgsnitch.git site && git archive FETCH_HEAD dist | tar -x"
+  },
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "pkgsnitch.benedikt-pkr.info", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

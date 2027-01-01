@@ -1,0 +1,5265 @@
+{
+  "schema": 1,
+  "verdict": "medium",
+  "outcomes": [
+    {
+      "ecosystem": "npm",
+      "name": "lodash",
+      "from": "4.18.0",
+      "to": "4.18.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "lodash",
+        "old": "4.18.0",
+        "new": "4.18.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 27
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "axios",
+      "from": "1.22.0",
+      "to": "1.23.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "axios",
+        "old": "1.22.0",
+        "new": "1.23.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1382
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 552
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "express",
+      "from": "5.2.1",
+      "to": "5.3.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "express",
+        "old": "5.2.1",
+        "new": "5.3.0",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "content-disposition 1.1.0 -> 2.0.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "content-type 1.0.5, 2.1.0 -> 2.1.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1421
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 223
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "react",
+      "from": "19.3.0",
+      "to": "19.3.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "react",
+        "old": "19.3.0",
+        "new": "19.3.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 28
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "react-dom",
+      "from": "19.3.0",
+      "to": "19.3.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "react-dom",
+        "old": "19.3.0",
+        "new": "19.3.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1356
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 31
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "vue",
+      "from": "3.5.48",
+      "to": "3.5.49",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "vue",
+        "old": "3.5.48",
+        "new": "3.5.49",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@vue/compiler-core 3.5.48 -> 3.5.49",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@vue/compiler-dom 3.5.48 -> 3.5.49",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@vue/compiler-sfc 3.5.48 -> 3.5.49",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@vue/compiler-ssr 3.5.48 -> 3.5.49",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@vue/reactivity 3.5.48 -> 3.5.49",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@vue/runtime-core 3.5.48 -> 3.5.49",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@vue/runtime-dom 3.5.48 -> 3.5.49",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@vue/server-renderer 3.5.48 -> 3.5.49",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@vue/shared 3.5.48 -> 3.5.49",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1379
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 71
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "next",
+      "from": "16.5.2",
+      "to": "16.5.3",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "next",
+        "old": "16.5.2",
+        "new": "16.5.3",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@next/env 16.5.2 -> 16.5.3",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@next/swc-darwin-arm64 16.5.2 -> 16.5.3",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@next/swc-darwin-x64 16.5.2 -> 16.5.3",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@next/swc-linux-arm64-gnu 16.5.2 -> 16.5.3",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@next/swc-linux-arm64-musl 16.5.2 -> 16.5.3",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@next/swc-linux-x64-gnu 16.5.2 -> 16.5.3",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@next/swc-linux-x64-musl 16.5.2 -> 16.5.3",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@next/swc-win32-arm64-msvc 16.5.2 -> 16.5.3",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@next/swc-win32-x64-msvc 16.5.2 -> 16.5.3",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1384
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 115
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "typescript",
+      "from": "7.0.2",
+      "to": "7.1.2",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "typescript",
+        "old": "7.0.2",
+        "new": "7.1.2",
+        "verdict": "low",
+        "findings": [
+          {
+            "severity": "low",
+            "change": "added",
+            "phase": null,
+            "title": "new dependency",
+            "target": "@typescript/typescript-android-arm64@7.1.2",
+            "why": "more code from another author enters your tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-aix-ppc64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-darwin-arm64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-darwin-x64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-freebsd-arm64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-freebsd-x64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-linux-arm 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-linux-arm64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-linux-loong64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-linux-mips64el 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-linux-ppc64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-linux-riscv64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-linux-s390x 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-linux-x64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-netbsd-arm64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-netbsd-x64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-openbsd-arm64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-openbsd-x64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-sunos-x64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-win32-arm64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@typescript/typescript-win32-x64 7.0.2 -> 7.1.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1357
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 27
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "tslib",
+      "from": "2.8.1",
+      "to": "2.9.1",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "tslib",
+        "old": "2.8.1",
+        "new": "2.9.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 29
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "chalk",
+      "from": "6.0.0",
+      "to": "6.0.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "chalk",
+        "old": "6.0.0",
+        "new": "6.0.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 42
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "commander",
+      "from": "15.0.0",
+      "to": "15.1.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "commander",
+        "old": "15.0.0",
+        "new": "15.1.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 45
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "debug",
+      "from": "4.4.1",
+      "to": "4.4.3",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "debug",
+        "old": "4.4.1",
+        "new": "4.4.3",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1355
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 35
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "semver",
+      "from": "7.8.5",
+      "to": "7.8.6",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "semver",
+        "old": "7.8.5",
+        "new": "7.8.6",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 73
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "uuid",
+      "from": "14.0.2",
+      "to": "14.0.3",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "uuid",
+        "old": "14.0.2",
+        "new": "14.0.3",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 83
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "glob",
+      "from": "15.0.20",
+      "to": "15.0.21",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "glob",
+        "old": "15.0.20",
+        "new": "15.0.21",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1360
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 27
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "minimist",
+      "from": "1.2.7",
+      "to": "1.2.8",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "minimist",
+        "old": "1.2.7",
+        "new": "1.2.8",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 27
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "yargs",
+      "from": "18.2.0",
+      "to": "18.2.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "yargs",
+        "old": "18.2.0",
+        "new": "18.2.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1368
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 214
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "dotenv",
+      "from": "18.0.9",
+      "to": "18.0.10",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "dotenv",
+        "old": "18.0.9",
+        "new": "18.0.10",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 27
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "eslint",
+      "from": "10.16.0",
+      "to": "10.17.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "eslint",
+        "old": "10.16.0",
+        "new": "10.17.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1439
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 215
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "prettier",
+      "from": "3.10.2",
+      "to": "3.10.3",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "prettier",
+        "old": "3.10.2",
+        "new": "3.10.3",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 33
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "webpack",
+      "from": "5.114.4",
+      "to": "5.114.5",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "webpack",
+        "old": "5.114.4",
+        "new": "5.114.5",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1420
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 31
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "vite",
+      "from": "8.4.5",
+      "to": "8.4.6",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "vite",
+        "old": "8.4.5",
+        "new": "8.4.6",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@oxc-project/types 0.163.0 -> 0.164.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-android-arm-eabi 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-android-arm64 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-darwin-arm64 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-darwin-x64 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-freebsd-x64 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-linux-arm-gnueabihf 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-linux-arm64-gnu 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-linux-arm64-musl 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-linux-ppc64-gnu 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-linux-s390x-gnu 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-linux-x64-gnu 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-linux-x64-musl 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-openharmony-arm64 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-wasm32-wasi 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-win32-arm64-msvc 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rolldown/binding-win32-x64-msvc 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "rolldown 1.5.1 -> 1.6.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1370
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 139
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "rollup",
+      "from": "5.2.0",
+      "to": "5.2.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "rollup",
+        "old": "5.2.0",
+        "new": "5.2.1",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-android-arm-eabi 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-android-arm64 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-android-x64 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-darwin-arm64 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-darwin-x64 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-freebsd-arm64 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-freebsd-x64 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-arm-gnueabihf 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-arm-musleabihf 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-arm64-gnu 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-arm64-musl 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-loong64-gnu 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-loong64-musl 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-ppc64-gnu 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-ppc64-musl 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-riscv64-gnu 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-riscv64-musl 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-s390x-gnu 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-x64-gnu 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-linux-x64-musl 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-openbsd-x64 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-openharmony-arm64 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-win32-arm64-msvc 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-win32-ia32-msvc 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-win32-x64-gnu 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@rollup/rollup-win32-x64-msvc 5.2.0 -> 5.2.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1356
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 60
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "esbuild",
+      "from": "0.28.1",
+      "to": "0.28.2",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "esbuild",
+        "old": "0.28.1",
+        "new": "0.28.2",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/aix-ppc64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/android-arm 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/android-arm64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/android-x64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/darwin-arm64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/darwin-x64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/freebsd-arm64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/freebsd-x64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/linux-arm 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/linux-arm64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/linux-ia32 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/linux-loong64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/linux-mips64el 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/linux-ppc64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/linux-riscv64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/linux-s390x 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/linux-x64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/netbsd-arm64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/netbsd-x64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/openbsd-arm64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/openbsd-x64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/openharmony-arm64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/sunos-x64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/win32-arm64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/win32-ia32 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@esbuild/win32-x64 0.28.1 -> 0.28.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1414
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 30
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "jest",
+      "from": "30.5.1",
+      "to": "30.5.2",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "jest",
+        "old": "30.5.1",
+        "new": "30.5.2",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/console 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/core 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/environment 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/expect 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/expect-utils 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/fake-timers 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/globals 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/reporters 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/source-map 30.5.0 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/test-result 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/test-sequencer 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@jest/transform 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "babel-jest 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "expect 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-circus 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-cli 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-config 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-diff 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-each 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-environment-node 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-matcher-utils 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-mock 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-resolve-dependencies 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-runner 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-runtime 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-snapshot 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jest-watcher 30.5.1 -> 30.5.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1689
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 78
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mocha",
+      "from": "12.0.2",
+      "to": "12.0.3",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "mocha",
+        "old": "12.0.2",
+        "new": "12.0.3",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1379
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 246
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "zod",
+      "from": "4.6.6",
+      "to": "4.6.7",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "zod",
+        "old": "4.6.6",
+        "new": "4.6.7",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 123
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "rxjs",
+      "from": "7.8.1",
+      "to": "7.8.2",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "rxjs",
+        "old": "7.8.1",
+        "new": "7.8.2",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1355
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 253
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "moment",
+      "from": "2.30.1",
+      "to": "2.31.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "moment",
+        "old": "2.30.1",
+        "new": "2.31.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 27
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "dayjs",
+      "from": "1.11.22",
+      "to": "1.11.23",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "dayjs",
+        "old": "1.11.22",
+        "new": "1.11.23",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 27
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "date-fns",
+      "from": "4.3.0",
+      "to": "4.4.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "date-fns",
+        "old": "4.3.0",
+        "new": "4.4.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 695
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "async",
+      "from": "3.2.5",
+      "to": "3.2.6",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "async",
+        "old": "3.2.5",
+        "new": "3.2.6",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 30
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "node-fetch",
+      "from": "3.3.1",
+      "to": "3.3.2",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "node-fetch",
+        "old": "3.3.1",
+        "new": "3.3.2",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1359
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 93
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ws",
+      "from": "8.23.3",
+      "to": "8.23.4",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "ws",
+        "old": "8.23.3",
+        "new": "8.23.4",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 58
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "socket.io",
+      "from": "4.8.3",
+      "to": "4.8.4",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "socket.io",
+        "old": "4.8.3",
+        "new": "4.8.4",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "base64id@2.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1376
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 124
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mongoose",
+      "from": "9.14.1",
+      "to": "9.14.2",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "mongoose",
+        "old": "9.14.1",
+        "new": "9.14.2",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1375
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 517
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "pg",
+      "from": "8.23.0",
+      "to": "8.23.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "pg",
+        "old": "8.23.0",
+        "new": "8.23.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1367
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 74
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mysql2",
+      "from": "3.26.7",
+      "to": "3.27.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "mysql2",
+        "old": "3.26.7",
+        "new": "3.27.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1365
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 140
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "redis",
+      "from": "6.3.1",
+      "to": "6.4.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "redis",
+        "old": "6.3.1",
+        "new": "6.4.0",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@redis/bloom 6.3.1 -> 6.4.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@redis/client 6.3.1 -> 6.4.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@redis/json 6.3.1 -> 6.4.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@redis/search 6.3.1 -> 6.4.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@redis/time-series 6.3.1 -> 6.4.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1360
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 756
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "sharp",
+      "from": "0.35.5",
+      "to": "0.35.6",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "sharp",
+        "old": "0.35.5",
+        "new": "0.35.6",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-darwin-arm64 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-darwin-x64 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-freebsd-wasm32 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-libvips-darwin-arm64 1.3.4 -> 1.3.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-libvips-darwin-x64 1.3.4 -> 1.3.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-libvips-linux-arm 1.3.4 -> 1.3.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-libvips-linux-arm64 1.3.4 -> 1.3.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-libvips-linux-ppc64 1.3.4 -> 1.3.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-libvips-linux-riscv64 1.3.4 -> 1.3.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-libvips-linux-s390x 1.3.4 -> 1.3.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-libvips-linux-x64 1.3.4 -> 1.3.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-libvips-linuxmusl-arm64 1.3.4 -> 1.3.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-libvips-linuxmusl-x64 1.3.4 -> 1.3.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-linux-arm 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-linux-arm64 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-linux-ppc64 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-linux-riscv64 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-linux-s390x 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-linux-x64 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-linuxmusl-arm64 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-linuxmusl-x64 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-wasm32 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-webcontainers-wasm32 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-win32-arm64 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-win32-ia32 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@img/sharp-win32-x64 0.35.5 -> 0.35.6",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1365
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 127
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "puppeteer",
+      "from": "26.2.0",
+      "to": "26.3.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "puppeteer",
+        "old": "26.2.0",
+        "new": "26.3.0",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "puppeteer-core 26.2.0 -> 26.3.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1586
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 1952
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "core-js",
+      "from": "3.51.0",
+      "to": "3.52.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "core-js",
+        "old": "3.51.0",
+        "new": "3.52.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1396
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 952
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@babel/core",
+      "from": "8.1.8",
+      "to": "8.1.9",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "@babel/core",
+        "old": "8.1.8",
+        "new": "8.1.9",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1396
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 302
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/node",
+      "from": "26.6.11",
+      "to": "26.6.12",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "@types/node",
+        "old": "26.6.11",
+        "new": "26.6.12",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1356
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 25
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "nanoid",
+      "from": "6.0.1",
+      "to": "6.0.2",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "nanoid",
+        "old": "6.0.1",
+        "new": "6.0.2",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 28
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "classnames",
+      "from": "2.5.0",
+      "to": "2.5.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "classnames",
+        "old": "2.5.0",
+        "new": "2.5.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1354
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 26
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "inquirer",
+      "from": "16.0.2",
+      "to": "16.0.3",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "inquirer",
+        "old": "16.0.2",
+        "new": "16.0.3",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "@inquirer/type 5.1.0, 5.1.1 -> 5.1.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1378
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 307
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "jsonwebtoken",
+      "from": "9.0.2",
+      "to": "9.0.3",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "jsonwebtoken",
+        "old": "9.0.2",
+        "new": "9.0.3",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jwa 1.4.2 -> 2.0.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "jws 3.2.3 -> 4.0.1",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1368
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 114
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "bcrypt",
+      "from": "5.1.1",
+      "to": "6.0.0",
+      "bump": "major",
+      "direct": true,
+      "advice": "review",
+      "reason": "new behavior: install script changed install: node-gyp-build",
+      "report": {
+        "schema": 1,
+        "package": "bcrypt",
+        "old": "5.1.1",
+        "new": "6.0.0",
+        "verdict": "medium",
+        "findings": [
+          {
+            "severity": "medium",
+            "change": "changed",
+            "phase": null,
+            "title": "install script changed",
+            "target": "install: node-gyp-build",
+            "why": "the command run on install is different",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "medium",
+            "change": "added",
+            "phase": "install",
+            "title": "runs command",
+            "target": "node-gyp-build",
+            "actor": "sh -c node-gyp-build (in bcrypt)",
+            "why": "starts a new process",
+            "evidence": "execve(\"/work/node_modules/.bin/node-gyp-build\", [\"node-gyp-build\"], 0x557cbc1cfe28 /* 51 vars */) = 0"
+          },
+          {
+            "severity": "medium",
+            "change": "added",
+            "phase": "install",
+            "title": "runs command",
+            "target": "node-gyp-build-test",
+            "actor": "sh -c node-gyp-build-test (in bcrypt)",
+            "why": "starts a new process",
+            "evidence": "execve(\"/work/node_modules/.bin/node-gyp-build-test\", [\"node-gyp-build-test\"], 0x5626fa24ee38 /* 51 vars */) = 0"
+          },
+          {
+            "severity": "low",
+            "change": "added",
+            "phase": null,
+            "title": "new dependency",
+            "target": "node-gyp-build@4.8.4",
+            "why": "more code from another author enters your tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "@mapbox/node-pre-gyp@1.0.11",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "abbrev@1.1.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "agent-base@6.0.2",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "ansi-regex@5.0.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "aproba@2.1.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "are-we-there-yet@2.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "balanced-match@1.0.2",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "brace-expansion@1.1.22",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "chownr@2.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "color-support@1.1.3",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "concat-map@0.0.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "console-control-strings@1.1.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "debug@4.4.3",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "delegates@1.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "detect-libc@2.1.2",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "emoji-regex@8.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "fs-minipass@2.1.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "fs.realpath@1.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "gauge@3.0.2",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "glob@7.2.3",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "has-unicode@2.0.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "https-proxy-agent@5.0.2",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "inflight@1.0.6",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "inherits@2.0.4",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "is-fullwidth-code-point@3.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "make-dir@3.1.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "minimatch@3.1.5",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "minipass@3.3.6, 5.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "minizlib@2.1.2",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "mkdirp@1.0.4",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "ms@2.1.3",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "node-fetch@2.7.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "nopt@5.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "npmlog@5.0.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "object-assign@4.1.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "once@1.4.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "path-is-absolute@1.0.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "readable-stream@3.6.2",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "rimraf@3.0.2",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "safe-buffer@5.2.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "semver@6.3.2, 7.8.6",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "set-blocking@2.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "signal-exit@3.0.7",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "string-width@4.2.3",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "string_decoder@1.4.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "strip-ansi@6.0.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "tar@6.2.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "tr46@0.0.3",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "util-deprecate@1.0.2",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "webidl-conversions@3.0.1",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "whatwg-url@5.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "wide-align@1.1.5",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "wrappy@1.0.2",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "yallist@4.0.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "node-addon-api 5.1.0 -> 8.9.2",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "DNS lookup",
+            "target": "github.com",
+            "why": "no longer observed"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "DNS lookup",
+            "target": "nodejs.org",
+            "why": "no longer observed"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "TLS connection",
+            "target": "github.com:443",
+            "why": "no longer observed"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "TLS connection",
+            "target": "nodejs.org:443",
+            "why": "no longer observed"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "runs command",
+            "target": "node /usr/local/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js clean",
+            "actor": "node node_modules/.bin/node-pre-gyp install --fallback-to-build (in bcrypt)",
+            "why": "no longer observed"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "runs command",
+            "target": "node /usr/local/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js configure --fallback-to-build --module=node_…",
+            "actor": "node node_modules/.bin/node-pre-gyp install --fallback-to-build (in bcrypt)",
+            "why": "no longer observed"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "runs command",
+            "target": "node node_modules/.bin/node-pre-gyp install --fallback-to-build",
+            "actor": "node-pre-gyp install --fallback-to-build (in bcrypt)",
+            "why": "no longer observed"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "runs command",
+            "target": "node-pre-gyp install --fallback-to-build",
+            "actor": "sh -c node-pre-gyp install --fallback-to-build (in bcrypt)",
+            "why": "no longer observed"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "runs command",
+            "target": "python3 -c import sys; print(\"%s.%s.%s\" % sys.version_info[:3]);",
+            "actor": "node /usr/local/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js configure --fallback-to-build --module=node_… (in bcrypt)",
+            "why": "no longer observed"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "runs command",
+            "target": "python3 -c import sys; sys.stdout.buffer.write(sys.executable.encode('utf-8'));",
+            "actor": "node /usr/local/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js configure --fallback-to-build --module=node_… (in bcrypt)",
+            "why": "no longer observed"
+          },
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": "install",
+            "title": "runs command",
+            "target": "sh -c node-pre-gyp install --fallback-to-build",
+            "actor": "node /usr/local/bin/npm rebuild --foreground-scripts",
+            "why": "no longer observed"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1454
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 37
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "nodemon",
+      "from": "3.1.14",
+      "to": "3.1.15",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "nodemon",
+        "old": "3.1.14",
+        "new": "3.1.15",
+        "verdict": "low",
+        "findings": [
+          {
+            "severity": "low",
+            "change": "added",
+            "phase": null,
+            "title": "new dependency",
+            "target": "@isaacs/nonrecursive-glob-match@1.1.15",
+            "why": "more code from another author enters your tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          },
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "minimatch 10.2.6 -> 11.0.33",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1384
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 182
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "requests",
+      "from": "2.34.1",
+      "to": "2.34.2",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "requests",
+        "old": "2.34.1",
+        "new": "2.34.2",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1187
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 237
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "urllib3",
+      "from": "2.8.0",
+      "to": "2.8.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "urllib3",
+        "old": "2.8.0",
+        "new": "2.8.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 853
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 180
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "certifi",
+      "from": "2026.10.23",
+      "to": "2026.11.20",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "certifi",
+        "old": "2026.10.23",
+        "new": "2026.11.20",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 698
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 85
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "idna",
+      "from": "3.21",
+      "to": "3.22",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "idna",
+        "old": "3.21",
+        "new": "3.22",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 722
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 55
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "charset-normalizer",
+      "from": "3.5.2",
+      "to": "3.5.3",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "charset-normalizer",
+        "old": "3.5.2",
+        "new": "3.5.3",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 738
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 70
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "setuptools",
+      "from": "84.2.0",
+      "to": "84.2.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "setuptools",
+        "old": "84.2.0",
+        "new": "84.2.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1990
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 282
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "wheel",
+      "from": "0.47.0",
+      "to": "0.48.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "wheel",
+        "old": "0.47.0",
+        "new": "0.48.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 883
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 33
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "numpy",
+      "from": "2.5.5",
+      "to": "2.6.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "numpy",
+        "old": "2.5.5",
+        "new": "2.6.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 3387
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 179
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pandas",
+      "from": "3.1.1",
+      "to": "3.1.2",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "pandas",
+        "old": "3.1.1",
+        "new": "3.1.2",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 11813
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 637
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "boto3",
+      "from": "1.45.10",
+      "to": "1.45.11",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "boto3",
+        "old": "1.45.10",
+        "new": "1.45.11",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 5563
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 408
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "botocore",
+      "from": "1.45.10",
+      "to": "1.45.11",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "botocore",
+        "old": "1.45.10",
+        "new": "1.45.11",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 5200
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 57
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pyyaml",
+      "from": "6.0.4",
+      "to": "6.0.5",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "pyyaml",
+        "old": "6.0.4",
+        "new": "6.0.5",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 761
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 71
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "six",
+      "from": "1.16.0",
+      "to": "1.17.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "six",
+        "old": "1.16.0",
+        "new": "1.17.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 672
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 42
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "python-dateutil",
+      "from": "3.0.0",
+      "to": "4.0.0",
+      "bump": "major",
+      "direct": true,
+      "advice": "review",
+      "reason": "no new behavior, but a major version: check the changelog for breaking changes",
+      "report": {
+        "schema": 1,
+        "package": "python-dateutil",
+        "old": "3.0.0",
+        "new": "4.0.0",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "removed",
+            "phase": null,
+            "title": "dependency removed",
+            "target": "six@1.17.0",
+            "why": "no longer in the tree",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1537
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 35
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "packaging",
+      "from": "26.3",
+      "to": "26.4",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "packaging",
+        "old": "26.3",
+        "new": "26.4",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 782
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 32
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "typing-extensions",
+      "from": "4.15.0",
+      "to": "4.16.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "typing-extensions",
+        "old": "4.15.0",
+        "new": "4.16.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 673
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 58
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "click",
+      "from": "8.5.0",
+      "to": "8.5.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "click",
+        "old": "8.5.0",
+        "new": "8.5.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 754
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 78
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "jinja2",
+      "from": "3.1.5",
+      "to": "3.1.6",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "jinja2",
+        "old": "3.1.5",
+        "new": "3.1.6",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 831
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 120
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "markupsafe",
+      "from": "3.0.3",
+      "to": "3.0.4",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "markupsafe",
+        "old": "3.0.3",
+        "new": "3.0.4",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 683
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 53
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "attrs",
+      "from": "26.1.0",
+      "to": "26.2.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "attrs",
+        "old": "26.1.0",
+        "new": "26.2.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 775
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 63
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "cryptography",
+      "from": "51.0.0",
+      "to": "51.0.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "cryptography",
+        "old": "51.0.0",
+        "new": "51.0.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1305
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 35
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "cffi",
+      "from": "2.1.0",
+      "to": "2.1.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "cffi",
+        "old": "2.1.0",
+        "new": "2.1.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 838
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 43
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pytz",
+      "from": "2026.5",
+      "to": "2026.6",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "pytz",
+        "old": "2026.5",
+        "new": "2026.6",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1323
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 48
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "protobuf",
+      "from": "7.37.0",
+      "to": "7.37.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "protobuf",
+        "old": "7.37.0",
+        "new": "7.37.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1033
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 31
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pydantic",
+      "from": "2.14.3",
+      "to": "2.14.4",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "pydantic",
+        "old": "2.14.3",
+        "new": "2.14.4",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "pydantic-core 2.50.4 -> 2.50.5",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1334
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 92
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "fastapi",
+      "from": "0.170.8",
+      "to": "0.170.9",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "fastapi",
+        "old": "0.170.8",
+        "new": "0.170.9",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 2439
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 388
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "flask",
+      "from": "3.1.2",
+      "to": "3.1.3",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "flask",
+        "old": "3.1.2",
+        "new": "3.1.3",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1471
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 291
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "django",
+      "from": "6.1.3",
+      "to": "6.1.4",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "django",
+        "old": "6.1.3",
+        "new": "6.1.4",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 10663
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 63
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "sqlalchemy",
+      "from": "2.1.9",
+      "to": "2.1.10",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "sqlalchemy",
+        "old": "2.1.9",
+        "new": "2.1.10",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 2027
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 271
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pytest",
+      "from": "9.1.1",
+      "to": "9.2.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "pytest",
+        "old": "9.1.1",
+        "new": "9.2.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 3104
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 256
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "rich",
+      "from": "14.3.4",
+      "to": "15.0.0",
+      "bump": "major",
+      "direct": true,
+      "advice": "review",
+      "reason": "no new behavior, but a major version: check the changelog for breaking changes",
+      "report": {
+        "schema": 1,
+        "package": "rich",
+        "old": "14.3.4",
+        "new": "15.0.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 3326
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 42
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "tqdm",
+      "from": "4.70.1",
+      "to": "4.70.2",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "tqdm",
+        "old": "4.70.1",
+        "new": "4.70.2",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 832
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 150
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pillow",
+      "from": "12.3.0",
+      "to": "13.0.0",
+      "bump": "major",
+      "direct": true,
+      "advice": "review",
+      "reason": "no new behavior, but a major version: check the changelog for breaking changes",
+      "report": {
+        "schema": 1,
+        "package": "pillow",
+        "old": "12.3.0",
+        "new": "13.0.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1218
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 35
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "aiohttp",
+      "from": "3.14.4",
+      "to": "3.14.5",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "aiohttp",
+        "old": "3.14.4",
+        "new": "3.14.5",
+        "verdict": "info",
+        "findings": [
+          {
+            "severity": "info",
+            "change": "changed",
+            "phase": null,
+            "title": "dependency version changed",
+            "target": "multidict 6.9.1 -> 7.3.0",
+            "why": "resolved to a different version",
+            "evidence": "read from the manifest and lockfile the fetch left behind"
+          }
+        ],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1422
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 284
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "httpx",
+      "from": "0.28.1",
+      "to": "0.29.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "httpx",
+        "old": "0.28.1",
+        "new": "0.29.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1451
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 166
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "colorama",
+      "from": "0.4.5",
+      "to": "0.4.6",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "colorama",
+        "old": "0.4.5",
+        "new": "0.4.6",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 733
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 60
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pyjwt",
+      "from": "2.15.0",
+      "to": "2.15.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "pyjwt",
+        "old": "2.15.0",
+        "new": "2.15.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 731
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 129
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "werkzeug",
+      "from": "3.1.8",
+      "to": "3.1.9",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "werkzeug",
+        "old": "3.1.8",
+        "new": "3.1.9",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 979
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 175
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "starlette",
+      "from": "1.11.1",
+      "to": "1.11.2",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "starlette",
+        "old": "1.11.1",
+        "new": "1.11.2",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1212
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 34
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "uvicorn",
+      "from": "0.57.0",
+      "to": "0.58.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "uvicorn",
+        "old": "0.57.0",
+        "new": "0.58.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 1094
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 211
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "beautifulsoup4",
+      "from": "4.14.3",
+      "to": "4.15.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "beautifulsoup4",
+        "old": "4.14.3",
+        "new": "4.15.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 832
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 99
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "lxml",
+      "from": "6.2.0",
+      "to": "6.2.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "lxml",
+        "old": "6.2.0",
+        "new": "6.2.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 971
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 32
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "psycopg2-binary",
+      "from": "2.9.12",
+      "to": "2.9.13",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "psycopg2-binary",
+        "old": "2.9.12",
+        "new": "2.9.13",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 757
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 101
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "scikit-learn",
+      "from": "1.9.1",
+      "to": "1.10.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "scikit-learn",
+        "old": "1.9.1",
+        "new": "1.10.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 14330
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 825
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "scipy",
+      "from": "1.18.0",
+      "to": "1.18.1",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "scipy",
+        "old": "1.18.0",
+        "new": "1.18.1",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 9019
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 228
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "greenlet",
+      "from": "3.5.5",
+      "to": "3.5.6",
+      "bump": "patch",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "greenlet",
+        "old": "3.5.5",
+        "new": "3.5.6",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 886
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 38
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "tomli",
+      "from": "2.4.1",
+      "to": "2.5.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "tomli",
+        "old": "2.4.1",
+        "new": "2.5.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 700
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 51
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pluggy",
+      "from": "1.6.0",
+      "to": "1.7.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "pluggy",
+        "old": "1.6.0",
+        "new": "1.7.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 735
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 72
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pycparser",
+      "from": "3.12",
+      "to": "3.13",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "pycparser",
+        "old": "3.12",
+        "new": "3.13",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 705
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 71
+          }
+        ]
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "jmespath",
+      "from": "1.0.1",
+      "to": "1.1.0",
+      "bump": "minor",
+      "direct": true,
+      "advice": "apply",
+      "reason": "no new behavior at install or import time",
+      "report": {
+        "schema": 1,
+        "package": "jmespath",
+        "old": "1.0.1",
+        "new": "1.1.0",
+        "verdict": "info",
+        "findings": [],
+        "phases": [
+          {
+            "phase": "install",
+            "exit_code": 0,
+            "syscalls": 717
+          },
+          {
+            "phase": "import",
+            "exit_code": 0,
+            "syscalls": 72
+          }
+        ]
+      }
+    }
+  ],
+  "skipped": 0
+}
