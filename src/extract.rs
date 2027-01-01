@@ -27,6 +27,11 @@ const ACTOR_MAX: usize = 120;
 struct Proc {
     actor: String,
     cwd: String,
+    /// Directory of the package this process works for: the first one it or a
+    /// parent entered. Changing the directory later does not shake it off.
+    package: Option<String>,
+    /// The scripts this process and its parents were started from.
+    scripts: Vec<String>,
 }
 
 /// Analyze one phase's trace. Returns the behaviors and the number of
@@ -96,6 +101,8 @@ impl Extractor {
             _ => Proc {
                 actor: String::new(),
                 cwd: WORK.to_string(),
+                package: None,
+                scripts: Vec::new(),
             },
         };
         self.procs.insert(pid, inherited.clone());
@@ -133,7 +140,15 @@ impl Extractor {
             }
             "chdir" if ok => {
                 if let Some(path) = path_arg(&call.args, &proc.cwd, 0) {
-                    self.procs.insert(call.pid, Proc { cwd: path, ..proc });
+                    let package = proc.package.clone().or_else(|| package_dir(&path));
+                    self.procs.insert(
+                        call.pid,
+                        Proc {
+                            cwd: path,
+                            package,
+                            ..proc
+                        },
+                    );
                 }
             }
             "open" | "openat" | "openat2" | "creat" => self.open(call, &proc),
@@ -182,11 +197,14 @@ impl Extractor {
             Some(pkg) => format!("{label} (in {pkg})"),
             None => label,
         };
+        let mut scripts = proc.scripts.clone();
+        scripts.extend(script_of(&call.args, &proc.cwd));
         self.procs.insert(
             call.pid,
             Proc {
                 actor,
-                cwd: proc.cwd.clone(),
+                scripts,
+                ..proc.clone()
             },
         );
     }
@@ -219,7 +237,7 @@ impl Extractor {
         // covering their tracks there.
         let counts = !rules::write_expected(&path)
             || is_own_manifest(&path, proc)
-            || (kind == Kind::Delete && is_running_script(&path, proc));
+            || (kind == Kind::Delete && proc.scripts.contains(&path));
         if counts && attempted(&call.ret) {
             self.record(kind, norm(&path), &proc.actor);
         }
@@ -361,26 +379,46 @@ fn truncate(s: &str) -> String {
     out
 }
 
-/// The `package.json` of the package the process was started in. Packages
-/// that install others below themselves write manifests too, those are not it.
+/// The `package.json` of the package the process works for. Packages that
+/// install others below themselves write manifests too, those are not it.
 fn is_own_manifest(path: &str, proc: &Proc) -> bool {
-    const MODULES: &str = "/node_modules/";
-    let (Some(at), Some(package)) = (proc.cwd.rfind(MODULES), package_of(&proc.cwd)) else {
-        return false;
-    };
-    let home = &proc.cwd[..at + MODULES.len()];
-    path.strip_prefix(home)
-        .and_then(|rest| rest.strip_suffix("/package.json"))
-        .is_some_and(|name| name == package)
+    proc.package
+        .as_deref()
+        .is_some_and(|dir| path.strip_prefix(dir) == Some("/package.json"))
 }
 
-/// The file the process itself was started from: `setup.js` for
-/// `node setup.js`.
-fn is_running_script(path: &str, proc: &Proc) -> bool {
-    path.contains("/node_modules/")
-        && proc.actor.split(' ').skip(1).take(2).any(|word| {
-            word == norm(path) || norm(&clean(&format!("{}/{word}", proc.cwd))) == norm(path)
-        })
+/// The script an exec call starts, if it lies in a package: `setup.js` for
+/// `node setup.js`, or the program itself for `./setup.sh`.
+fn script_of(args: &str, cwd: &str) -> Option<String> {
+    const INTERPRETERS: [&str; 7] = ["node", "python", "python3", "sh", "bash", "dash", "perl"];
+    let toks = strace::strings(args);
+    let program = &toks.iter().find(|t| t.depth == 0)?.value;
+    let file = if INTERPRETERS.contains(&basename(program)) {
+        // With these the code is on the command line, there is no file.
+        const INLINE: [&str; 6] = ["-c", "-e", "-p", "--eval", "--print", "-m"];
+        let mut words = toks.iter().filter(|t| t.depth == 1).skip(1);
+        let word =
+            words.find(|t| INLINE.contains(&t.value.as_str()) || !t.value.starts_with('-'))?;
+        if word.value.starts_with('-') {
+            return None;
+        }
+        &word.value
+    } else {
+        program
+    };
+    let path = if file.starts_with('/') {
+        clean(file)
+    } else {
+        clean(&format!("{cwd}/{file}"))
+    };
+    path.contains("/node_modules/").then_some(path)
+}
+
+/// The directory of the innermost package that `cwd` lies in.
+fn package_dir(cwd: &str) -> Option<String> {
+    const MODULES: &str = "/node_modules/";
+    let at = cwd.rfind(MODULES)? + MODULES.len();
+    Some(format!("{}{}", &cwd[..at], package_of(cwd)?))
 }
 
 /// The innermost package a directory under `node_modules` belongs to.
@@ -489,6 +527,45 @@ mod tests {
                 (Kind::Write, evil("package.json")),
                 (Kind::Delete, evil("package.json")),
                 (Kind::Delete, evil("setup.js")),
+            ]
+        );
+    }
+
+    /// The same through helper programs and from another directory. Clearing
+    /// away build results is everyday work and stays out of the report.
+    #[test]
+    fn tracks_covered_by_child_processes_are_reported_too() {
+        let trace = r#"1  execve("/usr/local/bin/npm", ["npm", "rebuild"], 0x0 /* 3 vars */) = 0
+1  clone(child_stack=NULL, flags=SIGCHLD) = 2
+2  chdir("/work/node_modules/evil") = 0
+2  execve("/bin/sh", ["sh", "-c", "./setup.sh"], 0x0 /* 3 vars */) = 0
+2  execve("./setup.sh", ["./setup.sh"], 0x0 /* 3 vars */) = 0
+2  clone(child_stack=NULL, flags=SIGCHLD) = 3
+3  execve("/usr/bin/rm", ["rm", "-rf", "build"], 0x0 /* 3 vars */) = 0
+3  unlinkat(AT_FDCWD</work/node_modules/evil>, "build/a.o", 0) = 0
+3  rmdir("build") = 0
+2  clone(child_stack=NULL, flags=SIGCHLD) = 4
+4  chdir("/tmp") = 0
+4  execve("/usr/bin/rm", ["rm", "/work/node_modules/evil/setup.sh"], 0x0 /* 3 vars */) = 0
+4  unlinkat(AT_FDCWD</tmp>, "/work/node_modules/evil/setup.sh", 0) = 0
+2  clone(child_stack=NULL, flags=SIGCHLD) = 5
+5  chdir("/tmp") = 0
+5  execve("/usr/bin/mv", ["mv", "x", "/work/node_modules/evil/package.json"], 0x0 /* 3 vars */) = 0
+5  rename("x", "/work/node_modules/evil/package.json") = 0
+2  clone(child_stack=NULL, flags=SIGCHLD) = 6
+6  execve("/usr/local/bin/node", ["node", "node_modules/rimraf/bin.js", "dist"], 0x0 /* 3 vars */) = 0
+6  rmdir("dist") = 0
+"#;
+        let got: Vec<_> = run(trace)
+            .into_iter()
+            .filter(|(kind, _, _)| *kind != Kind::Exec)
+            .map(|(kind, target, _)| (kind, target))
+            .collect();
+        assert_eq!(
+            got,
+            [
+                (Kind::Write, "node_modules/evil/package.json".to_string()),
+                (Kind::Delete, "node_modules/evil/setup.sh".to_string()),
             ]
         );
     }

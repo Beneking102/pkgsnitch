@@ -115,7 +115,7 @@ A rating says how alarming it is for a package to *start* doing something. A too
 - **It observes, it does not prove.** Code that waits for a date, checks for CI, or triggers only on a specific call stays quiet in a short run. A clean report means "nothing new was observed", not "safe".
 - **Only install and import are exercised.** With the network cut, an install script that downloads a binary fails there: the attempt is reported, what the binary would do is not. Requests inside TLS are seen as a connection to a host, not by content.
 - **Code for the browser is not run.** The chalk and debug compromise of September 2025 only acted inside web pages, and pkgsnitch sees nothing of it ([demo/chalk-2025](demo/chalk-2025)).
-- **Sandbox detection is possible**, and a container is not a hard boundary against kernel exploits. Run pkgsnitch where that is acceptable, such as a CI runner.
+- **Sandbox detection is possible.** A script that notices it is being watched can stay quiet, and a container is not a hard boundary against kernel exploits. Run pkgsnitch where that is acceptable, such as a CI runner.
 - **The sandbox covers npm and Python.** For the other ecosystems pkgsnitch reports outdated versions only, and only versions written in the files: what a Maven parent, a BOM or the vcpkg baseline decides is not there to read. A Python package without a wheel is installed without its dependencies.
 
 To try it without Docker, replay the recorded demo: `cargo run -- compare-dirs tests/fixtures/demo-old tests/fixtures/demo-new --explain`. The demo packages in `demo/` are harmless by construction; [demo/axios-2026](demo/axios-2026) rebuilds the axios compromise of March 2026. To report a vulnerability, see [SECURITY.md](SECURITY.md).

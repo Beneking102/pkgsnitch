@@ -29,3 +29,24 @@ pkgsnitch diff --explain pkgsnitch-case-http-1.14.0.tgz pkgsnitch-case-http-1.14
 ```
 
 pkgsnitch 0.3.0 rated this pair `medium`, which does not fail a check. Since 0.4.0 it is `critical`.
+
+## Variants
+
+`variants.sh` builds twelve more pairs that answer the obvious question: what if the attacker had done it another way? Their install hook is the same in both versions, so only the behavior can give them away.
+
+| Variant | What the new version does | 0.3.0 | 0.4.0 |
+|---|---|---|---|
+| `curl` | starts `curl` from a shell | medium | critical |
+| `wget` | the same with `wget` | medium | critical |
+| `encoded` | hides the command as Base64 and pipes it into `sh` | medium | critical |
+| `renamed` | copies `curl` to another name first | medium | high |
+| `node` | uses the HTTP client of Node.js | high | high |
+| `python` | uses Python | high | high |
+| `shell` | uses `/dev/tcp` of bash | high | high |
+| `address` | connects to an IP address without a name | high | high |
+| `tracks` | only cleans up, through `rm` and `mv` from another directory | medium | high |
+| `build` | ordinary build clean-up, must not fail a check | medium | medium |
+| `later` | waits for a date, stays unseen | info | info |
+| `watched` | notices the tracing and does nothing, stays unseen | info | info |
+
+A check fails from `high` upwards.

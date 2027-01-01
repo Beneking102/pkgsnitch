@@ -81,6 +81,21 @@ jobs:
           jq -e '.findings[] | select(.title == "DNS lookup" and .target == "c2.pkgsnitch-case.invalid")' axios.json
           jq -e '.findings[] | select(.title == "deletes file" and (.target | endswith("/setup.js")))' axios.json
           jq -e '.findings[] | select(.title == "writes file" and (.target | endswith("/package.json")))' axios.json
+      - name: Other ways to do the same must be flagged, an ordinary build must not
+        run: |
+          sh demo/axios-2026/variants.sh > /dev/null
+          check() {
+            status=0
+            target/release/pkgsnitch diff --format json \
+              "pkgsnitch-variant-$1-1.0.0.tgz" "pkgsnitch-variant-$1-1.0.1.tgz" > "variant-$1.json" || status=$?
+            echo "$1: $(jq -r .verdict "variant-$1.json"), exit status $status"
+            test "$(jq -r .verdict "variant-$1.json")" = "$2"
+          }
+          for name in curl wget encoded; do check $name critical; done
+          for name in renamed node python shell address tracks; do check $name high; done
+          check build medium
+          # Limits named in the README. If one of these turns up, correct the texts.
+          for name in later watched; do check $name info; done
       - name: Code that only runs in a browser stays unseen, as the README says
         run: |
           for version in 5.6.0 5.6.1; do npm pack --silent ./demo/chalk-2025/colors-$version; done
