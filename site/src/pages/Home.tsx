@@ -23,7 +23,7 @@ const COMMANDS: Array<{ command: string; text: string }> = [
   { command: "pkgsnitch outdated", text: "Lists pinned versions that are behind, in ten ecosystems from npm to Maven and Conan. Runs no package code." },
 ];
 
-const ACTION = `- uses: Beneking102/pkgsnitch@v0.3.0
+const ACTION = `- uses: Beneking102/pkgsnitch@v0.4.0
   with:
     lockfile: package-lock.json`;
 
