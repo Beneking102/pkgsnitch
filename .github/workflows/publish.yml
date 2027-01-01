@@ -1,7 +1,8 @@
 name: publish
 
 # Uploads the crate to crates.io: for every release tag, or by hand for
-# the version on main. Needs the repository secret CARGO_REGISTRY_TOKEN.
+# the version on main. Without the repository secret CARGO_REGISTRY_TOKEN
+# the crate is only checked, not uploaded.
 on:
   push:
     tags: ["v*"]
@@ -22,8 +23,18 @@ jobs:
           version=$(cargo metadata --no-deps --format-version 1 | jq -r '.packages[0].version')
           test "v$version" = "$GITHUB_REF_NAME"
       - run: cargo publish --locked --dry-run
+      - name: Look for the key
+        id: key
+        env:
+          TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
+        run: |
+          if [ -n "$TOKEN" ]; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::No CARGO_REGISTRY_TOKEN: the crate was checked but not uploaded."
+          fi
       - name: Upload
-        if: github.repository == 'Beneking102/pkgsnitch'
+        if: github.repository == 'Beneking102/pkgsnitch' && steps.key.outputs.found == 'true'
         env:
           CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
         run: cargo publish --locked
