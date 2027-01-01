@@ -1,0 +1,14 @@
+{
+  "name": "pkgsnitch-case-http",
+  "version": "1.14.1",
+  "description": "Case study fixture for pkgsnitch, modelled on the axios compromise of March 2026. Harmless by construction.",
+  "private": true,
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "pkgsnitch-case-crypto": "^4.2.1"
+  },
+  "bundleDependencies": [
+    "pkgsnitch-case-crypto"
+  ]
+}

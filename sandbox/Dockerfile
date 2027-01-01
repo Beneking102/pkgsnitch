@@ -3,8 +3,10 @@
 # contents, so editing any file here produces a fresh image.
 FROM node:22-trixie-slim
 
+# curl and wget are bait as well: a shell does not even try to start a program
+# that is missing, and then nothing of the request it would have made is seen.
 RUN apt-get update \
- && apt-get install -y --no-install-recommends strace ca-certificates git python3 python3-venv make g++ \
+ && apt-get install -y --no-install-recommends strace ca-certificates git python3 python3-venv make g++ curl wget \
  && rm -rf /var/lib/apt/lists/*
 
 # /probe is root-owned so observed code cannot tamper with the network log.

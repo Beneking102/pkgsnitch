@@ -65,6 +65,28 @@ jobs:
           # The planted token must be seen leaving, in the request body and as a DNS name.
           jq -e '.findings[] | select(.title == "exfiltrates secret" and (.target | startswith("HTTP request")))' report.json
           jq -e '.findings[] | select(.title == "exfiltrates secret" and (.target | startswith("DNS lookup")))' report.json
+      - name: The rebuilt axios compromise must be flagged, and so must its clean-up
+        run: |
+          sh demo/axios-2026/pack.sh
+          set +e
+          target/release/pkgsnitch diff --format json \
+            pkgsnitch-case-http-1.14.0.tgz pkgsnitch-case-http-1.14.1.tgz > axios.json
+          status=$?
+          set -e
+          cat axios.json
+          test "$status" -eq 1
+          test "$(jq -r .verdict axios.json)" = critical
+          jq -e '.findings[] | select(.title == "new dependency with install script" and .severity == "high")' axios.json
+          jq -e '.findings[] | select(.title == "runs command" and .severity == "critical" and (.target | startswith("curl ")))' axios.json
+          jq -e '.findings[] | select(.title == "DNS lookup" and .target == "c2.pkgsnitch-case.invalid")' axios.json
+          jq -e '.findings[] | select(.title == "deletes file" and (.target | endswith("/setup.js")))' axios.json
+          jq -e '.findings[] | select(.title == "writes file" and (.target | endswith("/package.json")))' axios.json
+      - name: Code that only runs in a browser stays unseen, as the README says
+        run: |
+          for version in 5.6.0 5.6.1; do npm pack --silent ./demo/chalk-2025/colors-$version; done
+          target/release/pkgsnitch diff --format json \
+            pkgsnitch-case-colors-5.6.0.tgz pkgsnitch-case-colors-5.6.1.tgz > chalk.json
+          jq -e '.verdict == "info" and (.findings | length == 0)' chalk.json
       - name: An unchanged release must be clean
         run: |
           target/release/pkgsnitch diff \

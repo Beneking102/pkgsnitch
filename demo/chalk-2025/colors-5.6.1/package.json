@@ -1,0 +1,8 @@
+{
+  "name": "pkgsnitch-case-colors",
+  "version": "5.6.1",
+  "description": "Case study fixture for pkgsnitch, modelled on the chalk and debug compromise of September 2025. Harmless by construction.",
+  "private": true,
+  "main": "index.js",
+  "license": "MIT"
+}

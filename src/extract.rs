@@ -201,7 +201,8 @@ impl Extractor {
                 .iter()
                 .any(|f| flags.contains(f));
         if writes {
-            if !rules::write_expected(&path) && attempted(&call.ret) {
+            let counts = !rules::write_expected(&path) || is_own_manifest(&path, proc);
+            if counts && attempted(&call.ret) {
                 self.record(Kind::Write, norm(&path), &proc.actor);
             }
         } else if rules::sensitive(&path).is_some() {
@@ -214,7 +215,12 @@ impl Extractor {
         let Some(path) = path_arg(&call.args, &proc.cwd, index) else {
             return;
         };
-        if !rules::write_expected(&path) && attempted(&call.ret) {
+        // Packages may do as they like in their own directory, except for
+        // covering their tracks there.
+        let counts = !rules::write_expected(&path)
+            || is_own_manifest(&path, proc)
+            || (kind == Kind::Delete && is_running_script(&path, proc));
+        if counts && attempted(&call.ret) {
             self.record(kind, norm(&path), &proc.actor);
         }
     }
@@ -355,6 +361,28 @@ fn truncate(s: &str) -> String {
     out
 }
 
+/// The `package.json` of the package the process was started in. Packages
+/// that install others below themselves write manifests too, those are not it.
+fn is_own_manifest(path: &str, proc: &Proc) -> bool {
+    const MODULES: &str = "/node_modules/";
+    let (Some(at), Some(package)) = (proc.cwd.rfind(MODULES), package_of(&proc.cwd)) else {
+        return false;
+    };
+    let home = &proc.cwd[..at + MODULES.len()];
+    path.strip_prefix(home)
+        .and_then(|rest| rest.strip_suffix("/package.json"))
+        .is_some_and(|name| name == package)
+}
+
+/// The file the process itself was started from: `setup.js` for
+/// `node setup.js`.
+fn is_running_script(path: &str, proc: &Proc) -> bool {
+    path.contains("/node_modules/")
+        && proc.actor.split(' ').skip(1).take(2).any(|word| {
+            word == norm(path) || norm(&clean(&format!("{}/{word}", proc.cwd))) == norm(path)
+        })
+}
+
 /// The innermost package a directory under `node_modules` belongs to.
 fn package_of(cwd: &str) -> Option<String> {
     let rest = &cwd[cwd.rfind("/node_modules/")? + "/node_modules/".len()..];
@@ -432,6 +460,36 @@ mod tests {
             got.len(),
             expect.len(),
             "unexpected extra behaviors: {got:#?}"
+        );
+    }
+
+    /// The clean-up of the axios dropper of March 2026: remove the script, then
+    /// put a harmless manifest in place of the one that started it.
+    #[test]
+    fn covering_tracks_is_reported() {
+        let trace = r#"1  execve("/usr/local/bin/npm", ["npm", "rebuild"], 0x0 /* 3 vars */) = 0
+1  clone(child_stack=NULL, flags=SIGCHLD) = 2
+2  chdir("/work/node_modules/a/node_modules/evil") = 0
+2  execve("/usr/local/bin/node", ["node", "setup.js"], 0x0 /* 3 vars */) = 0
+2  unlink("/work/node_modules/a/node_modules/evil/setup.js") = 0
+2  unlink("package.json") = 0
+2  rename("package.md", "package.json") = 0
+2  unlink("/work/node_modules/a/node_modules/evil/build/tmp.o") = 0
+2  rename("x", "/work/node_modules/a/node_modules/evil/node_modules/b/package.json") = 0
+"#;
+        let evil = |file: &str| format!("node_modules/a/node_modules/evil/{file}");
+        let got: Vec<_> = run(trace)
+            .into_iter()
+            .filter(|(kind, _, _)| *kind != Kind::Exec)
+            .map(|(kind, target, _)| (kind, target))
+            .collect();
+        assert_eq!(
+            got,
+            [
+                (Kind::Write, evil("package.json")),
+                (Kind::Delete, evil("package.json")),
+                (Kind::Delete, evil("setup.js")),
+            ]
         );
     }
 

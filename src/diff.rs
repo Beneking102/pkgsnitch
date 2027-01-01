@@ -103,9 +103,10 @@ fn merge_repeats(findings: Vec<Finding>) -> Vec<Finding> {
 /// shell is only how a script gets started. Report the command it ran and
 /// drop the wrapper.
 fn is_shell_wrapper(b: &Behavior, added: &[&Behavior]) -> bool {
-    const SHELLS: [&str; 3] = ["sh -c ", "bash -c ", "dash -c "];
     b.kind == Kind::Exec
-        && SHELLS.iter().any(|shell| b.target.starts_with(shell))
+        && rules::SHELLS
+            .iter()
+            .any(|shell| b.target.starts_with(shell))
         && added
             .iter()
             .any(|x| x.kind == Kind::Exec && x.phase == b.phase && x.actor.starts_with(&b.target))
@@ -230,8 +231,10 @@ fn dependencies(old: &Profile, new: &Profile, mode: Mode, out: &mut Vec<Finding>
             continue;
         }
         match old.manifest.packages.get(dep) {
+            // As alarming as an install script of the package's own: adding a
+            // dependency is the quieter way to run the same code.
             None if scripted => out.push(manifest_finding(
-                Severity::Medium,
+                Severity::High,
                 Change::Added,
                 "new dependency with install script",
                 format!("{dep}@{}", join(versions)),
@@ -248,7 +251,7 @@ fn dependencies(old: &Profile, new: &Profile, mode: Mode, out: &mut Vec<Finding>
                 let gained_script = scripted && !old.manifest.install_scripts.contains(dep);
                 out.push(manifest_finding(
                     if gained_script {
-                        Severity::Medium
+                        Severity::High
                     } else {
                         Severity::Info
                     },
